@@ -1,0 +1,21 @@
+# 知识资产声明 —— private-radio-stations 仓（P3 实测抽样补声明，2026-12-06）
+# 联邦视图只引用本文件；本仓是这些资产的唯一权威。
+schema: pkm/entry/v0
+repo: private-radio-stations
+role: 本地转播站 monorepo（电台；投资组合分级 ② 保留）
+owner: SIWPAN
+assets:
+  - path: docs/HARNESS_NOTES.md
+    kind: record
+    freshness: 90d
+    expires: never
+  - path: docs/MERGE_PLAN.md
+    kind: spec
+    freshness: 90d
+    expires: on:合并完成（计划文档随合并退役）
+  - path: docs/ROADMAP_*.md
+    kind: record
+    freshness: 90d
+    expires: never
+knowledge:
+  toolkit: none
